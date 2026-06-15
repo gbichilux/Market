@@ -392,7 +392,7 @@ const PANELS = {
   findings: <FindingsPanel />,
 };
 
-export default function SqueezeApp({ OnBack }) {
+export default function SqueezeApp({ onBack }) {
   const [activeTab, setActiveTab] = useState("dtc");
 
   return (

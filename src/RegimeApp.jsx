@@ -345,7 +345,7 @@ const TABS = [
   { key: "robust",    label: "ROBUSTNESS"     },
 ];
 
-export default function RegimeApp({ OnBack }) {
+export default function RegimeApp({ onBack }) {
   const [activeTab, setActiveTab] = useState("equity");
 
   const panels = {
