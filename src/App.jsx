@@ -5,8 +5,8 @@ import RegimeApp from "./RegimeApp.jsx";
 export default function App() {
   const [page, setPage] = useState(null);
 
-  if (page === "squeeze") return <SqueezeApp />;
-  if (page === "regime") return <RegimeApp />;
+  if (page === "squeeze") return <SqueezeApp onBack={() => setPage(null)} />;
+  if (page === "regime") return <RegimeApp onBack={() => setPage(null)} />;
 
   return (
     <div style={{ minHeight: "100vh", background: "#090D18", color: "#DCE8F5",

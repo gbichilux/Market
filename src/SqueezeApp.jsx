@@ -392,12 +392,18 @@ const PANELS = {
   findings: <FindingsPanel />,
 };
 
-export default function SqueezeApp() {
+export default function SqueezeApp({ OnBack }) {
   const [activeTab, setActiveTab] = useState("dtc");
 
   return (
     <div style={{ minHeight: "100vh", background: C.bg, color: C.text, fontFamily: "'Inter',system-ui,sans-serif", padding: "24px 16px" }}>
       <div style={{ maxWidth: 900, margin: "0 auto" }}>
+
+	<button onClick={onBack} style={{
+	  marginBottom: 16, padding: "6px 14px", fontSize: 11, fontFamily: "monospace",
+          	background: "transparent", color: C.muted, border: `1px solid ${C.border}`,
+          	borderRadius: 6, cursor: "pointer"
+       	 }}>← Back to menu</button>
 
         {/* Header */}
         <div style={{ marginBottom: 28 }}>
